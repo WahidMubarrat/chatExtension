@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { width: 300px; margin: 0; padding: 14px; font: 14px/1.4 system-ui, "Segoe UI", Roboto, sans-serif; color: #111b21; background: #fff; }
+header { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; }
+.logo { width: 38px; height: 38px; border-radius: 10px; background: #25d366; display: grid; place-items: center; font-size: 20px; }
+h1 { font-size: 15px; margin: 0; }
+header p { margin: 0; font-size: 12px; color: #667781; }
+.row { display: flex; justify-content: space-between; align-items: center; padding: 9px 0; border-top: 1px solid #eceff1; cursor: pointer; }
+.group { padding: 9px 0; border-top: 1px solid #eceff1; }
+.label { font-size: 12px; color: #667781; margin-bottom: 6px; display: flex; justify-content: space-between; }
+.label b { color: #111b21; }
+.seg { display: flex; background: #f0f2f5; border-radius: 10px; padding: 3px; gap: 3px; }
+.seg button { flex: 1; border: 0; background: transparent; padding: 7px 4px; border-radius: 8px; font: inherit; font-size: 13px; cursor: pointer; color: #3b4a54; }
+.seg button.active { background: #fff; color: #111b21; font-weight: 600; box-shadow: 0 1px 2px rgba(0,0,0,.15); }
+input[type=range] { width: 100%; accent-color: #25d366; }
+.switch { appearance: none; width: 38px; height: 22px; border-radius: 11px; background: #c5cbd0; position: relative; cursor: pointer; transition: background .15s; margin: 0; }
+.switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 18px; height: 18px; border-radius: 50%; background: #fff; transition: transform .15s; box-shadow: 0 1px 2px rgba(0,0,0,.3); }
+.switch:checked { background: #25d366; }
+.switch:checked::after { transform: translateX(16px); }
+footer { margin-top: 8px; padding-top: 10px; border-top: 1px solid #eceff1; font-size: 11px; color: #8696a0; text-align: center; }
+body.off .group, body.off .row:not(:first-of-type) { opacity: .45; pointer-events: none; }

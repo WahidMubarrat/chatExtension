@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="logo">💬</div>
+    <div>
+      <h1>Chat Bubbles for AI</h1>
+      <p>Make AI chats look like a messenger</p>
+    </div>
+  </header>
+
+  <label class="row">
+    <span>Enabled</span>
+    <input type="checkbox" id="enabled" class="switch">
+  </label>
+
+  <div class="group">
+    <div class="label">Style</div>
+    <div class="seg" data-group="style">
+      <button data-value="whatsapp">WhatsApp</button>
+      <button data-value="messenger">Messenger</button>
+    </div>
+  </div>
+
+  <div class="group">
+    <div class="label">Colors</div>
+    <div class="seg" data-group="mode">
+      <button data-value="auto">Match site</button>
+      <button data-value="light">Light</button>
+      <button data-value="dark">Dark</button>
+    </div>
+  </div>
+
+  <label class="row">
+    <span>Show time &amp; ticks</span>
+    <input type="checkbox" id="timestamps" class="switch">
+  </label>
+
+  <div class="group">
+    <div class="label">Bubble width <b id="wval">78%</b></div>
+    <input type="range" id="width" min="50" max="95" step="1">
+  </div>
+
+  <footer>Works on ChatGPT · Gemini · Claude · Grok · DeepSeek · Perplexity</footer>
+  <script src="popup.js"></script>
+</body>
+</html>

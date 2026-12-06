@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Chat Bubbles for AI",
+  "version": "1.0.0",
+  "description": "Makes ChatGPT, Gemini, Claude, Grok, DeepSeek and Perplexity look like WhatsApp or Messenger.",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "Chat Bubbles for AI",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*",
+        "https://gemini.google.com/*",
+        "https://claude.ai/*",
+        "https://grok.com/*",
+        "https://chat.deepseek.com/*",
+        "https://www.perplexity.ai/*",
+        "https://perplexity.ai/*"
+      ],
+      "css": ["content.css"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
