@@ -183,9 +183,7 @@ your browser version, and the HTML of one user message and one AI message
 
 ---
 
-## License
 
-MIT. See `LICENSE`. Add a LICENSE file with your name and the year.
 
 ## Disclaimer
 
